@@ -8,6 +8,16 @@ Turns meeting recordings into transcripts and draft minutes.
 
 The app takes a meeting recording in mixed Malay and English, produces a time-stamped transcript, and drafts the minutes with AI. Audio is extracted from video inside the browser, so the video itself is never uploaded.
 
+## Screenshots
+
+**Time-stamped transcript with speaker labels (fictional meeting)**
+
+![Editable meeting transcript](docs/screenshots/transcript.jpg)
+
+**Meeting details and draft minutes**
+
+![Draft minutes with attendance and agenda](docs/screenshots/minutes.jpg)
+
 ## Features
 
 - Audio and video input, with audio extracted in the browser by ffmpeg.wasm
