@@ -1,0 +1,6 @@
+AddType application/wasm .wasm
+AddType text/javascript .js
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType application/wasm "access plus 30 days"
+</IfModule>

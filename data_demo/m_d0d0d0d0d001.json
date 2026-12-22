@@ -1,0 +1,92 @@
+{
+  "id": "d0d0d0d0d001",
+  "title": "Mesyuarat Jawatankuasa Program Bil. 3/2026 (DEMO)",
+  "date": "2026-12-10",
+  "time": "3.00 petang - 5.30 petang",
+  "venue": "Bilik Mesyuarat Utama (contoh)",
+  "attendees": "Pengerusi (Demo)\nSetiausaha (Demo)\nBendahari (Demo)\nAJK 1 (Demo)",
+  "agenda": "1. Pengesahan minit lalu\n2. Laporan kewangan\n3. Persediaan program seterusnya\n4. Hal-hal lain",
+  "lang": "ms",
+  "prompt": "",
+  "filename": "rakaman-demo.m4a",
+  "duration": 224,
+  "bounds": [
+    [
+      0,
+      224
+    ]
+  ],
+  "done": [
+    0
+  ],
+  "segments": [
+    {
+      "s": 0,
+      "e": 27,
+      "c": 0,
+      "sp": "PENGERUSI",
+      "t": "Assalamualaikum dan selamat petang semua. Saya buka mesyuarat Jawatankuasa Program kali ketiga."
+    },
+    {
+      "s": 27,
+      "e": 50,
+      "c": 0,
+      "sp": "PENGERUSI",
+      "t": "Agenda pertama, pengesahan minit mesyuarat lalu. Ada sebarang pindaan?"
+    },
+    {
+      "s": 50,
+      "e": 73,
+      "c": 0,
+      "sp": "SETIAUSAHA",
+      "t": "Tiada pindaan. Dicadangkan oleh Encik Ali dan disokong oleh Puan Mira."
+    },
+    {
+      "s": 73,
+      "e": 95,
+      "c": 0,
+      "sp": "PENGERUSI",
+      "t": "Baik, minit disahkan. Seterusnya laporan kewangan oleh Bendahari."
+    },
+    {
+      "s": 95,
+      "e": 125,
+      "c": 0,
+      "sp": "BENDAHARI",
+      "t": "Baki semasa akaun program ialah RM 4,250. Perbelanjaan bulan lepas RM 1,180 untuk sewaan dewan dan cenderamata."
+    },
+    {
+      "s": 125,
+      "e": 153,
+      "c": 0,
+      "sp": "AJK 1",
+      "t": "So for the next event, we need to confirm the venue before end of this month, kalau tidak harga naik."
+    },
+    {
+      "s": 153,
+      "e": 175,
+      "c": 0,
+      "sp": "PENGERUSI",
+      "t": "Setuju. Setiausaha tolong hantar surat tempahan dewan minggu ini."
+    },
+    {
+      "s": 175,
+      "e": 198,
+      "c": 0,
+      "sp": "SETIAUSAHA",
+      "t": "Baik, saya akan sediakan surat dan edarkan kepada AJK untuk semakan."
+    },
+    {
+      "s": 198,
+      "e": 224,
+      "c": 0,
+      "sp": "PENGERUSI",
+      "t": "Hal-hal lain? Tiada. Mesyuarat ditangguhkan pada jam 5.30 petang. Terima kasih semua."
+    }
+  ],
+  "tver": 1,
+  "notes": [],
+  "minit": "MINIT MESYUARAT JAWATANKUASA PROGRAM BIL. 3/2026 (DEMO)\n\n1. PENGESAHAN MINIT\n   Minit mesyuarat lalu disahkan tanpa pindaan.\n\n2. LAPORAN KEWANGAN\n   Baki semasa RM 4,250. Perbelanjaan bulan lepas RM 1,180.\n\n3. PERSEDIAAN PROGRAM SETERUSNYA\n   Tindakan: Setiausaha menyediakan surat tempahan dewan minggu ini.\n\n4. PENANGGUHAN\n   Mesyuarat ditangguhkan pada jam 5.30 petang.\n\n(Data rekaan untuk demo)",
+  "created": "2026-12-10T17:40:00+08:00",
+  "updated": "2026-12-10T18:05:00+08:00"
+}

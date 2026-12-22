@@ -1,0 +1,29 @@
+SISTEM TRANSKRIP & MINIT MESYUARAT
+==================================
+
+CARA MULA (sekali sahaja)
+1. Daftar percuma di https://console.groq.com  → menu "API Keys" → Create API Key.
+2. Buka config.php, tampal key:  define('GROQ_API_KEY', 'gsk_....');
+3. Hidupkan Apache dalam XAMPP, buka  http://localhost/minit
+
+CARA GUNA
+1. Isi tajuk + tarikh → "Seterusnya".
+2. Pilih fail rakaman (mp3/m4a/wav/mp4 dll) → "Mula transkrip".
+   - Audio dipotong ±6 minit di tempat senyap, dihantar satu-satu ke Groq Whisper.
+   - Jika terhenti / had percuma dicapai, sistem tunggu sendiri. Jika tab tertutup,
+     buka semula & pilih fail SAMA — bahagian yang siap tidak diulang.
+3. Tab "Transkrip": betulkan teks, isi Penutur (Shift+Enter = salin penutur ke baris bawah),
+   klik masa untuk dengar (pilih fail audio dulu). Ctrl+S simpan.
+4. Tab "Draf Minit": isi Masa, Tempat, Kehadiran, Agenda → "Jana Draf Minit (AI)".
+   Semak bahagian [SEMAK]. Muat turun Word / TXT.
+
+NOTA
+- Guna Chrome atau Edge (paling stabil untuk fail audio besar).
+- Fail VIDEO (MP4 Zoom/Meet/telefon, MOV, MKV, AVI, WMV, 3GP) disokong: sistem guna ffmpeg
+  dalam browser (folder assets/ffmpeg, ±31MB) untuk ekstrak audio sahaja — video tidak dimuat naik.
+  Kali pertama dimuatkan ambil sedikit masa; selepas itu disimpan dalam cache browser.
+- Fail audio TIDAK disimpan di server. Data mesyuarat disimpan dalam folder data/ (JSON).
+- Audio & transkrip dihantar ke Groq (syarikat AI luar) untuk diproses.
+- Jika upload ke hosting: WAJIB isi APP_PASSWORD dalam config.php.
+- Ralat "SSL certificate problem": letak fail cacert.pem (dari curl.se/docs/caextract.html)
+  dalam folder minit.
